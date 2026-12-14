@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohammad Rehan Qureshi 👋</h1>
+<h1 align="center">Hi, I'm Mohammad Rehan Qureshi </h1>
 <p align="center"><b>Data Engineer</b> · Snowflake · dbt · PySpark · Airflow · Bangalore, India</p>
 
 <p align="center">
